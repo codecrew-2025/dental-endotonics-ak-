@@ -1,0 +1,51 @@
+﻿# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+
+# Local tooling/history
+.dist/
+.history/
+
+# Environment / secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+client/.env
+server/.env
+
+# Build output
+client/dist/
+dist/
+
+# Local temp backups & generated files
+.tmp_render_changes/
+IMPLEMENTATION_COMPLETE.txt
+ORAL_MEDICINE_COMPLETE.md
+ORAL_MEDICINE_IMPLEMENTATION.md
+*.zip
+
+# Kiro IDE internal files
+.kiro/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+.vercel
